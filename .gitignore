@@ -1,0 +1,10 @@
+.env
+*.db
+__pycache__/
+.ipynb_checkpoints/
+
+.config/
+.streamlit/
+sample_data/
+smart_expense_prediction_model (1).pkl
+synthetic_personal_finance_dataset (1).csv
